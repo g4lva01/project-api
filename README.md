@@ -32,6 +32,7 @@ Para Git Flow: Use git flow init, crie branches de feature para mudanças, relea
 ### Estrutura do Código
 Estrutura do repositório:
 
+```text
 project-api/
 ├── app/
 │   ├── __init__.py
